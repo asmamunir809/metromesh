@@ -1,0 +1,44 @@
+16 27
+City_Hospital H
+Sector_A N
+Sector_B N
+Sector_C N
+Sector_D N
+Market N
+University N
+Clinic H
+Airport N
+Stadium N
+Park N
+Library N
+Mall N
+Railway_Station N
+Court N
+Cantt_Hospital H
+City_Hospital Sector_A 2.1
+Sector_A Sector_B 2.8
+Sector_B Market 1.5
+City_Hospital University 4.0
+University Market 2.2
+University Clinic 1.2
+Clinic Market 3.0
+Sector_A University 3.6
+Sector_B Sector_C 3.3
+Sector_C Sector_D 1.9
+Sector_D Park 2.5
+Park Stadium 1.7
+Stadium Mall 2.4
+Mall Market 3.8
+Market Library 2.6
+Library Court 1.4
+Court Railway_Station 2.0
+Railway_Station Airport 5.2
+Airport Cantt_Hospital 3.1
+Cantt_Hospital Railway_Station 2.9
+Cantt_Hospital Mall 4.5
+Sector_C Park 3.7
+Library Mall 2.3
+Clinic Library 3.4
+Court Sector_D 4.1
+Stadium Airport 6.0
+Sector_A Sector_C 4.4
